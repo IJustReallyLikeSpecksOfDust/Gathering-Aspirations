@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "Gathering Aspirations.sln"
+    "dotnet.defaultSolution": "Gathering-Aspirations.sln"
 }
